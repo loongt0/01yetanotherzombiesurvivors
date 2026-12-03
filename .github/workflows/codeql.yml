@@ -24,4 +24,4 @@ jobs:
           languages: javascript-typescript
           build-mode: none
           queries: security-extended
-      - uses: github/codeql-action/analyze@fddeee1a7ece751b577e409a89057319e3172939 # v4
+      - uses: github/codeql-action/analyze@59eef11129f86847cb3154fdca26c7105232bcce # v4
